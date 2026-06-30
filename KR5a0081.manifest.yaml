@@ -1,0 +1,63 @@
+canonical_identifier: bkk:krp/KR5a0081/v1
+canonical_location: https://kanripo.org/bkk/KR5a0081/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 洞真太微黃書天帝君石景金陽素經
+  identifiers:
+    alt_id:
+    - DZ0081
+  date: '2015-08-28 23:35:49.357630'
+  source:
+    repository: kanripo
+    path: KR5a0081
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0081_000.yaml, hash: 'sha256:e1ca9c9fac650d321f5ed79c1cee9f035cfbf8921ddea96ef86337dc11fc3c27'}
+  - {seq: 1, filename: KR5a0081_001.yaml, hash: 'sha256:f1fc03b1ec36776faece0b54c0687178dc4690da591a5db6ce55aafff6c50064'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0081_000.markers.yaml, hash: 'sha256:a621af649dcd6433caa7752b69a5e629571bff1b552f4f771685f283b3a51f64'}
+  - {seq: 1, role: markers, filename: assets/KR5a0081_001.markers.yaml, hash: 'sha256:0bca71a696dac81e0e80b2983cb13e7830ae5b07f7ab6442ea76552b48e00eea'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0081_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 1879
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5a0081_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 529
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:63052ca20705323d504df7caa6dba772ee2c84fe208f6130ca681a23a0700a1f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

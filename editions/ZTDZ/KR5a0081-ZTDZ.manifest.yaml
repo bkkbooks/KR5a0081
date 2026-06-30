@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR5a0081/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0081/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 洞真太微黃書天帝君石景金陽素經
+  date: '2015-08-28 23:35:49.357630'
+  source:
+    repository: kanripo
+    path: KR5a0081
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0081_000-ZTDZ.yaml, hash: 'sha256:6d5b48c8e70604b40cadec2aa07eb07eda597657856594a75069883d9455cd7b'}
+  - {seq: 1, filename: KR5a0081_001-ZTDZ.yaml, hash: 'sha256:a8f9c28a126cecd575354591d100599f96f8a6d1a59571ecab4d39ae8850862c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0081_000-ZTDZ.markers.yaml, hash: 'sha256:9f02a0e2194b0ad67ed2cdbd3ebe8fa5c240ef957f997286b58b70ee6ce8b732'}
+  - {seq: 1, role: markers, filename: assets/KR5a0081_001-ZTDZ.markers.yaml, hash: 'sha256:bb81e717728a5e49bb36893dfa4383302a3258502d1aeee0340cbffe2cca640a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0081_SJB_000-020162a
+    span:
+    - body
+    - 0
+    - 1879
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5a0081_SJB_001-020165b
+    span:
+    - body
+    - 0
+    - 529
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:d7b6dc86a9d20fb85b7f976abf4ff6d41b0a8af8f368713ea42f57731983002d

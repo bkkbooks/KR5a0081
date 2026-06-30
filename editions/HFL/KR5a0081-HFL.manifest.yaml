@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR5a0081/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0081/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 洞真太微黃書天帝君石景金陽素經
+  date: '2015-08-28 23:35:49.357630'
+  source:
+    repository: kanripo
+    path: KR5a0081
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0081_000-HFL.yaml, hash: 'sha256:035f70a114273b03cd527e6e996aa0ffa8e56bf8fe758c5403ee3a7a0af37a05'}
+  - {seq: 1, filename: KR5a0081_001-HFL.yaml, hash: 'sha256:16dce5320cb682bd0a9b21b0ec00f5670ad10e720e04465dc4fae7243dea3f36'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0081_000-HFL.markers.yaml, hash: 'sha256:e3d0b2e3f4aed98dad2ba57252f96192c93dc1c4bd7ae596a9b6a7719dc3e6d2'}
+  - {seq: 1, role: markers, filename: assets/KR5a0081_001-HFL.markers.yaml, hash: 'sha256:808c365009a9c344f9b7aea37b51fb684593e5555cfa1433258559f4181a8173'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0081_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 1879
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5a0081_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 529
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:27b3847dc20c4e5e4a546108f2fb9e791389139e04a5adee8be92deef91e155d
